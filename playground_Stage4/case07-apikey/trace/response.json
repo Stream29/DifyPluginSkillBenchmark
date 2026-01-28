@@ -1,0 +1,72 @@
+[
+  {
+    "request": {
+      "invoke_id": "auth-001",
+      "type": "tool",
+      "action": "validate_tool_credentials",
+      "request": {
+        "provider": "apikey_provider",
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5107"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "auth-001",
+        "type": "plugin_response",
+        "response": {
+          "result": true
+        }
+      },
+      {
+        "invoke_id": "auth-001",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "invoke_id": "auth-002",
+      "type": "tool",
+      "action": "invoke_tool",
+      "request": {
+        "provider": "apikey_provider",
+        "tool": "ping_auth",
+        "tool_parameters": {},
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5107"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "auth-002",
+        "type": "plugin_response",
+        "response": {
+          "message": {
+            "json_object": {
+              "body": "{\"api_key\":\"demo\"}",
+              "ok": true,
+              "path": "/auth/ping"
+            }
+          },
+          "meta": null,
+          "type": "json"
+        }
+      },
+      {
+        "invoke_id": "auth-002",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 05:28:21 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 05:28:21 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case08_oauth:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:21 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case08_oauth:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:26 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:27 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:27 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:28 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/pydantic/v1/datetime_parse.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:29 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Listing './.venv/lib/python3.12/site-packages/tiktoken-0.8.0.dist-info'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:29 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/werkzeug/test.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:29 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case08_oauth:0.0.1 - Compiling './main.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:30 environment_python.go:333: [32m[INFO]pre-loaded the plugin benchmark/case08_oauth:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:28:32 run.go:147: [32m[INFO]plugin benchmark/case08_oauth:0.0.1 started[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"plugin_ready","response":{"info":"plugin loaded"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_RAW: 2026/01/29 05:28:34 stdio.go:173: [32m[INFO]plugin benchmark/case08_oauth:0.0.1: Installed tool: mock_oauth[0m
+PLUGIN_OUT: {"invoke_id":"oauth-001","type":"plugin_response","response":{"credentials":{"access_token":"mock-access-token-12345","refresh_token":"mock-refresh-token-67890","token_type":"Bearer"},"expires_at":1769639315,"metadata":{}}}
+PLUGIN_OUT: {"invoke_id":"oauth-001","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_OUT: {"invoke_id":"oauth-002","type":"plugin_response","response":{"credentials":{"access_token":"mock-refreshed-access-token-99999","refresh_token":"mock-new-refresh-token-88888","token_type":"Bearer"},"expires_at":1769639315}}
+PLUGIN_OUT: {"invoke_id":"oauth-002","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}

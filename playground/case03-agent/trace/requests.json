@@ -1,0 +1,15 @@
+[
+  {
+    "invoke_id": "agent-001",
+    "type": "agent_strategy",
+    "action": "invoke_agent_strategy",
+    "request": {
+      "agent_strategy_provider": "mock_agent_strategy",
+      "agent_strategy": "mock_agent_strategy",
+      "agent_strategy_params": {
+        "task": "hello",
+        "context": {"base_url": "http://127.0.0.1:5103", "api_key": "demo"}
+      }
+    }
+  }
+]

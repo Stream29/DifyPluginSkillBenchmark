@@ -1,0 +1,48 @@
+identity:
+  author: benchmark
+  name: crawl_provider
+  label:
+    en_US: Website Crawl Provider
+    zh_Hans: 网站爬取提供商
+  description:
+    en_US: Provider for website crawl datasource
+    zh_Hans: 网站爬取数据源提供商
+  icon: icon.svg
+
+provider_type: website_crawl
+
+help:
+  title:
+    en_US: Get API Key
+    zh_Hans: 获取API密钥
+  url:
+    en_US: http://127.0.0.1:5102
+
+credentials_schema:
+  - variable: api_key
+    type: secret-input
+    required: true
+    label:
+      en_US: API Key
+      zh_Hans: API密钥
+    placeholder:
+      en_US: Enter your API key
+      zh_Hans: 输入您的API密钥
+
+  - variable: base_url
+    type: text-input
+    required: true
+    default: http://127.0.0.1:5102
+    label:
+      en_US: Base URL
+      zh_Hans: 基础URL
+    placeholder:
+      en_US: Enter base URL
+      zh_Hans: 输入基础URL
+
+datasources:
+  - datasources/website_crawl.yaml
+
+extra:
+  python:
+    source: provider/crawl_provider.py

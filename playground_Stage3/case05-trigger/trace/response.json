@@ -1,0 +1,101 @@
+[
+  {
+    "request": {
+      "invoke_id": "trigger-001",
+      "type": "trigger",
+      "action": "subscribe_trigger",
+      "request": {
+        "provider": "ping_trigger",
+        "credentials": {
+          "token": "demo",
+          "base_url": "http://127.0.0.1:5105"
+        },
+        "credential_type": "api-key",
+        "endpoint": "http://example.com/webhook",
+        "parameters": {
+          "event": "ping"
+        },
+        "user_id": "user-001"
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "trigger-001",
+        "type": "plugin_response",
+        "response": {
+          "subscription": {
+            "endpoint": "http://example.com/webhook",
+            "expires_at": -1,
+            "parameters": {
+              "event": "ping"
+            },
+            "properties": {
+              "event": "ping",
+              "token": "demo"
+            }
+          }
+        }
+      },
+      {
+        "invoke_id": "trigger-001",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "invoke_id": "trigger-002",
+      "type": "trigger",
+      "action": "invoke_trigger_event",
+      "request": {
+        "provider": "ping_trigger",
+        "event": "ping",
+        "credentials": {
+          "token": "demo",
+          "base_url": "http://127.0.0.1:5105"
+        },
+        "credential_type": "api-key",
+        "subscription": {
+          "endpoint": "http://example.com/webhook",
+          "parameters": {
+            "event": "ping"
+          },
+          "properties": {
+            "event": "ping",
+            "token": "demo"
+          }
+        },
+        "user_id": "user-001",
+        "raw_http_request": "504f5354202f7472696767657220485454502f312e310d0a486f73743a206c6f63616c686f73740d0a436f6e74656e742d547970653a206170706c69636174696f6e2f6a736f6e0d0a436f6e74656e742d4c656e6774683a2032390d0a0d0a7b226576656e74223a2270696e67222c227061796c6f6164223a7b226d7367223a2268656c6c6f227d7d",
+        "parameters": {
+          "event": "ping"
+        },
+        "payload": {
+          "msg": "hello"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "trigger-002",
+        "type": "plugin_response",
+        "response": {
+          "cancelled": false,
+          "variables": {
+            "msg": "hello"
+          }
+        }
+      },
+      {
+        "invoke_id": "trigger-002",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  }
+]

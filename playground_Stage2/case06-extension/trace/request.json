@@ -1,0 +1,14 @@
+[
+  {
+    "invoke_id": "endpoint-001",
+    "type": "endpoint",
+    "action": "invoke_endpoint",
+    "request": {
+      "path": "/proxy",
+      "method": "POST",
+      "body": {
+        "text": "hello"
+      }
+    }
+  }
+]

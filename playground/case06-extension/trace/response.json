@@ -1,0 +1,34 @@
+[
+  {
+    "request": {
+      "invoke_id": "endpoint-001",
+      "type": "endpoint",
+      "action": "invoke_endpoint",
+      "request": {
+        "settings": {},
+        "raw_http_request": "504f5354202f70726f787920485454502f312e310d0a486f73743a206c6f63616c686f73740d0a436f6e74656e742d547970653a206170706c69636174696f6e2f6a736f6e0d0a436f6e74656e742d4c656e6774683a2031360d0a0d0a7b2274657874223a2268656c6c6f227d"
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "endpoint-001",
+        "type": "plugin_response",
+        "response": {
+          "headers": {
+            "Content-Length": "71",
+            "Content-Type": "application/json"
+          },
+          "result": "7b226f6b223a20747275652c202270617468223a20222f657874656e73696f6e2f6563686f222c2022626f6479223a20227b5c22746578745c223a5c2268656c6c6f5c227d227d",
+          "status": 200
+        }
+      },
+      {
+        "invoke_id": "endpoint-001",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  }
+]

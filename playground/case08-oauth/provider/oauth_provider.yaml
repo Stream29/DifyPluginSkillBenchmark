@@ -1,0 +1,57 @@
+identity:
+  author: benchmark
+  name: mock_oauth
+  label:
+    en_US: Mock OAuth Provider
+    zh_Hans: Mock OAuth 提供者
+  description:
+    en_US: Provider with OAuth authentication
+    zh_Hans: 使用OAuth认证的提供者
+  icon: icon.svg
+  tags:
+    - utilities
+
+oauth_schema:
+  client_schema:
+    - name: client_id
+      type: secret-input
+      required: true
+      label:
+        en_US: Client ID
+        zh_Hans: 客户端ID
+    - name: client_secret
+      type: secret-input
+      required: true
+      label:
+        en_US: Client Secret
+        zh_Hans: 客户端密钥
+    - name: base_url
+      type: text-input
+      required: true
+      default: "http://127.0.0.1:5108"
+      label:
+        en_US: Base URL
+        zh_Hans: 基础URL
+  credentials_schema:
+    - name: access_token
+      type: secret-input
+      label:
+        en_US: Access Token
+        zh_Hans: 访问令牌
+    - name: refresh_token
+      type: secret-input
+      label:
+        en_US: Refresh Token
+        zh_Hans: 刷新令牌
+    - name: expires_at
+      type: secret-input
+      label:
+        en_US: Expires At
+        zh_Hans: 过期时间
+
+tools:
+  - tools/oauth_ping.yaml
+
+extra:
+  python:
+    source: provider/oauth_provider.py

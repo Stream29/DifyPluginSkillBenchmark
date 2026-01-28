@@ -1,0 +1,15 @@
+Sending validate_datasource_credentials...
+Response: []
+Sending invoke_website_datasource_get_crawl...
+Traceback (most recent call last):
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case02-datasource/test_client.py", line 154, in <module>
+    main()
+    ~~~~^^
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case02-datasource/test_client.py", line 140, in main
+    resp2 = client.invoke("datasource", "invoke_website_datasource_get_crawl", req2)
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case02-datasource/test_client.py", line 55, in invoke
+    self.proc.stdin.write(json.dumps(payload) + "\n")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name=4 encoding='UTF-8'>
+BrokenPipeError: [Errno 32] Broken pipe

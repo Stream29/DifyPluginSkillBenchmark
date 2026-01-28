@@ -1,0 +1,32 @@
+identity:
+  name: mock_agent_strategy
+  author: benchmark
+  label:
+    en_US: "MockAgentStrategy"
+    zh_Hans: "MockAgentStrategy"
+    ja_JP: "MockAgentStrategy"
+description:
+  en_US: "MockAgentStrategy"
+  zh_Hans: "MockAgentStrategy"
+  ja_JP: "MockAgentStrategy"
+parameters:
+  - name: model
+    type: model-selector
+    scope: tool-call&llm
+    required: true
+    label:
+      en_US: Model
+      zh_Hans: 模型
+      pt_BR: Model
+      ja_JP: モデル
+  - name: tools
+    type: array[tools]
+    required: true
+    label:
+      en_US: Tools list
+      zh_Hans: 工具列表
+      pt_BR: Tools list
+      ja_JP: ツールリスト
+extra:
+  python:
+    source: strategies/mock_agent_strategy.py

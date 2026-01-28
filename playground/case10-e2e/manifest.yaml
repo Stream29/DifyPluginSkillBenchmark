@@ -1,0 +1,29 @@
+version: 0.0.1
+type: plugin
+author: benchmark
+name: case10-e2e
+created_at: 2026-01-28T00:00:00Z
+label:
+  en_US: "Case10 E2E Echo"
+description:
+  en_US: "Full chain E2E plugin with credential validation and echo_request tool"
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+    network:
+      enabled: true
+plugins:
+  tools:
+    - provider/provider.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main

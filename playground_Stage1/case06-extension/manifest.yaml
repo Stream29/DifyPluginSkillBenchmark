@@ -1,0 +1,33 @@
+version: 0.0.1
+type: plugin
+author: benchmark
+name: case06_extension
+created_at: "2026-01-28T00:00:00Z"
+label:
+  en_US: Case06 Extension
+  zh_Hans: 用例06扩展
+description:
+  en_US: Extension plugin for benchmark case06 - proxy endpoint
+icon: icon.svg
+
+meta:
+  version: 0.0.1
+  arch: [amd64, arm64]
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+
+plugins:
+  endpoints:
+    - group/proxy_group.yaml
+
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: false
+    model:
+      enabled: false
+    endpoint:
+      enabled: true

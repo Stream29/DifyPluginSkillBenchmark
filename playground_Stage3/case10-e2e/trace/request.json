@@ -1,0 +1,32 @@
+[
+  {
+    "invoke_id": "e2e-001",
+    "type": "tool",
+    "action": "validate_tool_credentials",
+    "request": {
+      "provider": "case10_e2e",
+      "credentials": {
+        "api_key": "demo",
+        "base_url": "http://127.0.0.1:5110"
+      }
+    }
+  },
+  {
+    "invoke_id": "e2e-002",
+    "type": "tool",
+    "action": "invoke_tool",
+    "request": {
+      "provider": "case10_e2e",
+      "tool": "echo_request",
+      "tool_parameters": {
+        "params": {
+          "text": "hello"
+        }
+      },
+      "credentials": {
+        "api_key": "demo",
+        "base_url": "http://127.0.0.1:5110"
+      }
+    }
+  }
+]

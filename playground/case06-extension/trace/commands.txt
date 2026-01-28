@@ -1,0 +1,3 @@
+uv run --no-project python /home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case06-extension/mock_server.py
+dify plugin run /home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case06-extension/case06-extension.difypkg -m stdio -r json -l
+uv run --no-project python run_e2e.py /home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case06-extension

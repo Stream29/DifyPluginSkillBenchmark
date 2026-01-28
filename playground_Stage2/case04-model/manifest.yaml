@@ -1,0 +1,33 @@
+version: 0.0.1
+type: plugin
+author: benchmark
+name: mock_model_provider
+label:
+  en_US: Mock Model Provider
+  zh_Hans: Mock 模型提供商
+description:
+  en_US: Model plugin that posts to mock server for E2E testing
+icon: icon.svg
+created_at: 2026-01-28T22:01:00+08:00
+
+meta:
+  version: 0.0.1
+  arch: [amd64, arm64]
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: "1.7.0"
+
+plugins:
+  models:
+    - provider/mock_model.yaml
+
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: true
+    model:
+      enabled: true
+      llm: true

@@ -1,0 +1,19 @@
+[
+  {
+    "invoke_id": "auth-001",
+    "type": "tool",
+    "action": "validate_tool_credentials",
+    "request": {
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5107"}
+    }
+  },
+  {
+    "invoke_id": "auth-002",
+    "type": "tool",
+    "action": "invoke_tool",
+    "request": {
+      "tool_name": "ping_auth",
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5107"}
+    }
+  }
+]

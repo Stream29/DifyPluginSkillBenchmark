@@ -1,0 +1,49 @@
+[
+  {
+    "request": {
+      "invoke_id": "tool-001",
+      "type": "tool",
+      "action": "validate_tool_credentials",
+      "request": {
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5101"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "tool-001",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ImportError\",\"message\":\"cannot import name 'LLMResultChunkWithStructuredOutput' from 'dify_plugin.entities.model.llm' (/tmp/plugin-run-1032695768/benchmark/case01_tool-0.0.1@1f6ba6b8ffd60d2b8a08c45383413d5a71a0a7fec97d6b890af6292a44c40ccf/.venv/lib/python3.12/site-packages/dify_plugin/entities/model/llm.py)\"}"
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "invoke_id": "tool-002",
+      "type": "tool",
+      "action": "invoke_tool",
+      "request": {
+        "tool_name": "search",
+        "query": "hello",
+        "limit": 3,
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5101"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "tool-002",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ImportError\",\"message\":\"cannot import name 'LLMResultChunkWithStructuredOutput' from 'dify_plugin.entities.model.llm' (/tmp/plugin-run-1032695768/benchmark/case01_tool-0.0.1@1f6ba6b8ffd60d2b8a08c45383413d5a71a0a7fec97d6b890af6292a44c40ccf/.venv/lib/python3.12/site-packages/dify_plugin/entities/model/llm.py)\"}"
+        }
+      }
+    ]
+  }
+]

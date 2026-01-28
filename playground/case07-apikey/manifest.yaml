@@ -1,0 +1,36 @@
+version: 0.0.1
+type: plugin
+author: benchmark
+name: case07_apikey
+created_at: "2024-01-01T00:00:00Z"
+label:
+  en_US: Case07 API Key Auth
+  zh_Hans: 用例07 API Key认证
+description:
+  en_US: Tool plugin with API key authentication
+  zh_Hans: 使用API Key认证的工具插件
+icon: icon.svg
+
+meta:
+  version: 0.0.1
+  arch: [amd64, arm64]
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+
+plugins:
+  tools:
+    - provider/apikey_provider.yaml
+
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: true
+    model:
+      enabled: false
+      llm: false
+
+tags:
+  - utilities

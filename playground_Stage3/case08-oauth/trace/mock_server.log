@@ -1,0 +1,2 @@
+Mock server running on http://127.0.0.1:5108
+MOCK_RECEIVED path=/oauth/refresh body={"client_id":"foo","client_secret":"bar","refresh_token":"fake-refresh-token","grant_type":"refresh_token"}

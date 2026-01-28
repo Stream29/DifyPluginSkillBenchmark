@@ -1,0 +1,54 @@
+[
+  {
+    "request": {
+      "invoke_id": "oauth-001",
+      "type": "oauth",
+      "action": "get_credentials",
+      "request": {
+        "provider": "mock_oauth",
+        "redirect_uri": "http://localhost/callback",
+        "credentials": {
+          "client_id": "foo",
+          "client_secret": "bar",
+          "base_url": "http://127.0.0.1:5108"
+        },
+        "code": "fake-code"
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "oauth-001",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ImportError\",\"message\":\"cannot import name 'LLMResultChunkWithStructuredOutput' from 'dify_plugin.entities.model.llm' (/tmp/plugin-run-2782906010/benchmark/case08_oauth-0.0.1@459d9cdcdcbf240682472cb94362ae784a6cb4dbe4add0489af7fe28e3f78f59/.venv/lib/python3.12/site-packages/dify_plugin/entities/model/llm.py)\"}"
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "invoke_id": "oauth-002",
+      "type": "oauth",
+      "action": "refresh_credentials",
+      "request": {
+        "provider": "mock_oauth",
+        "redirect_uri": "http://localhost/callback",
+        "credentials": {
+          "client_id": "foo",
+          "client_secret": "bar",
+          "base_url": "http://127.0.0.1:5108"
+        },
+        "refresh_token": "fake-refresh-token"
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "oauth-002",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ImportError\",\"message\":\"cannot import name 'LLMResultChunkWithStructuredOutput' from 'dify_plugin.entities.model.llm' (/tmp/plugin-run-2782906010/benchmark/case08_oauth-0.0.1@459d9cdcdcbf240682472cb94362ae784a6cb4dbe4add0489af7fe28e3f78f59/.venv/lib/python3.12/site-packages/dify_plugin/entities/model/llm.py)\"}"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+identity:
+  name: website_crawl
+  author: benchmark
+  label:
+    en_US: Website Crawl
+    zh_Hans: 网站爬取
+
+description:
+  en_US: Crawl websites and extract content
+  zh_Hans: 爬取网站并提取内容
+
+parameters: []
+
+output_schema:
+  type: object
+  properties:
+    content:
+      type: string
+      description: Crawled content from the website
+
+extra:
+  python:
+    source: datasources/website_crawl.py

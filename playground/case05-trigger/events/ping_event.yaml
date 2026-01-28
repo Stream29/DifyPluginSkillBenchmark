@@ -1,0 +1,37 @@
+identity:
+  name: ping
+  author: benchmark
+  label:
+    en_US: Ping Event
+    zh_Hans: Ping事件
+
+description:
+  en_US: Triggered when a ping event is received
+
+parameters:
+  - name: msg_filter
+    type: string
+    required: false
+    label:
+      en_US: Message Filter
+    description:
+      en_US: Optional filter for message content
+
+
+output_schema:
+  type: object
+  properties:
+    event:
+      type: string
+      description: Event type
+    msg:
+      type: string
+      description: Message content
+    timestamp:
+      type: number
+      description: Event timestamp
+  required: [event, msg]
+
+extra:
+  python:
+    source: events/ping_event.py

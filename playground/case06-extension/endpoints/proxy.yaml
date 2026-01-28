@@ -1,0 +1,6 @@
+path: "/proxy"
+method: "POST"
+
+extra:
+  python:
+    source: endpoints/proxy.py

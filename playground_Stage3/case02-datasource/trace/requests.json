@@ -1,0 +1,24 @@
+[
+  {
+    "invoke_id": "ds-001",
+    "type": "datasource",
+    "action": "validate_datasource_credentials",
+    "request": {
+      "provider": "crawl_provider",
+      "user_id": "user-001",
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5102"}
+    }
+  },
+  {
+    "invoke_id": "ds-002",
+    "type": "datasource",
+    "action": "invoke_website_datasource_get_crawl",
+    "request": {
+      "provider": "crawl_provider",
+      "user_id": "user-001",
+      "datasource": "website_crawl",
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5102"},
+      "datasource_parameters": {"url": "https://example.com"}
+    }
+  }
+]

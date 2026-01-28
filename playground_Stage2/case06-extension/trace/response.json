@@ -1,0 +1,25 @@
+[
+  {
+    "request": {
+      "invoke_id": "endpoint-001",
+      "type": "endpoint",
+      "action": "invoke_endpoint",
+      "request": {
+        "path": "/proxy",
+        "method": "POST",
+        "body": {
+          "text": "hello"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "endpoint-001",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ImportError\",\"message\":\"cannot import name 'LLMResultChunkWithStructuredOutput' from 'dify_plugin.entities.model.llm' (/tmp/plugin-run-3361222750/benchmark/case06_extension-0.0.1@430b18f8bb03e47da409d69c070b46fe5a4dac18eeb8908b6b1e77d6d30595be/.venv/lib/python3.12/site-packages/dify_plugin/entities/model/llm.py)\"}"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+identity:
+  name: ping_auth
+  author: benchmark
+  label:
+    en_US: Ping Auth
+    zh_Hans: 认证Ping
+
+description:
+  human:
+    en_US: Ping the auth endpoint
+    zh_Hans: Ping认证端点
+  llm: Ping the authentication endpoint to verify connectivity
+
+parameters: []
+
+extra:
+  python:
+    source: tools/ping_auth.py

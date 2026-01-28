@@ -1,0 +1,20 @@
+[
+  {
+    "invoke_id": "e2e-001",
+    "type": "tool",
+    "action": "validate_tool_credentials",
+    "request": {
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5110"}
+    }
+  },
+  {
+    "invoke_id": "e2e-002",
+    "type": "tool",
+    "action": "invoke_tool",
+    "request": {
+      "tool_name": "echo_request",
+      "params": {"text": "hello"},
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5110"}
+    }
+  }
+]

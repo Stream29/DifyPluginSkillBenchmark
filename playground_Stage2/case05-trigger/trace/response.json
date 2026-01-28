@@ -1,0 +1,37 @@
+[
+  {
+    "request": {
+      "invoke_id": "trigger-001",
+      "type": "trigger",
+      "action": "subscribe_trigger",
+      "request": {
+        "parameters": {
+          "event": "ping"
+        },
+        "credentials": {
+          "token": "demo",
+          "base_url": "http://127.0.0.1:5105"
+        }
+      }
+    },
+    "responses": []
+  },
+  {
+    "request": {
+      "invoke_id": "trigger-002",
+      "type": "trigger",
+      "action": "invoke_trigger_event",
+      "request": {
+        "event": "ping",
+        "payload": {
+          "msg": "hello"
+        },
+        "credentials": {
+          "token": "demo",
+          "base_url": "http://127.0.0.1:5105"
+        }
+      }
+    },
+    "responses": []
+  }
+]

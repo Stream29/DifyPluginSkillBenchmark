@@ -1,0 +1,14 @@
+[
+  {
+    "invoke_id": "mock-001",
+    "type": "tool",
+    "action": "invoke_tool",
+    "request": {
+      "provider": "case09_localdata",
+      "user_id": "user-001",
+      "tool": "fetch_data",
+      "tool_parameters": {"item_id": "item-123"},
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5109"}
+    }
+  }
+]

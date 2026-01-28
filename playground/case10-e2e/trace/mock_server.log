@@ -1,0 +1,5 @@
+Mock server running on http://127.0.0.1:5110
+MOCK_RECEIVED path=/e2e/echo body={"api_key":"demo","action":"validate"}
+127.0.0.1 - - [29/Jan/2026 04:44:04] "POST /e2e/echo HTTP/1.1" 200 -
+MOCK_RECEIVED path=/e2e/echo body={"api_key":"demo","params":{"text":"hello"}}
+127.0.0.1 - - [29/Jan/2026 04:44:04] "POST /e2e/echo HTTP/1.1" 200 -

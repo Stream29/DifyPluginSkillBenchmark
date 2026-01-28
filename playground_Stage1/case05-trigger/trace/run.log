@@ -1,0 +1,41 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 01:56:32 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 01:56:32 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case05_trigger:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:32 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case05_trigger:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:33 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:33 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:33 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:33 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:33 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:34 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:34 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:34 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:34 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:35 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/pydantic/v1/datetime_parse.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:35 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Listing './.venv/lib/python3.12/site-packages/tiktoken-0.8.0.dist-info'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:35 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/werkzeug/test.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:35 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case05_trigger:0.0.1 - Compiling './events/ping_event.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:35 environment_python.go:333: [32m[INFO]pre-loaded the plugin benchmark/case05_trigger:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:36 run.go:147: [32m[INFO]plugin benchmark/case05_trigger:0.0.1 started[0m
+PLUGIN_STARTUP: 2026/01/29 01:56:37 run.go:135: [31m[ERROR]plugin benchmark/case05_trigger:0.0.1 exited with error: exit status 1
+PLUGIN_STARTUP: Traceback (most recent call last):
+PLUGIN_STARTUP: File "<frozen runpy>", line 198, in _run_module_as_main
+PLUGIN_STARTUP: File "<frozen runpy>", line 88, in _run_code
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: File "/tmp/plugin-run-4249703455/benchmark/case05_trigger-0.0.1@d334d3e56ad4c30613b4684703b75be485a1b86a4004951a2926eaafe8ce8eb6/main.py", line 3, in <module>
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: plugin = Plugin()
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: ^^^^^^^^
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: TypeError: Plugin.__init__() missing 1 required positional argument: 'config'
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: [0m
+PLUGIN_STARTUP: 2026/01/29 01:56:37 run.go:185: [32m[INFO]plugin benchmark/case05_trigger:0.0.1 stopped[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"plugin_ready","response":{"info":"plugin loaded"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_ERROR: timeout waiting for response
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_ERROR: timeout waiting for response

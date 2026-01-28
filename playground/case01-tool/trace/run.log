@@ -1,0 +1,28 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 03:53:21 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 03:53:21 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case01_tool:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:21 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case01_tool:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:22 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:22 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:22 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:22 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:22 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/pydantic/v1/datetime_parse.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Listing './.venv/lib/python3.12/site-packages/tiktoken-0.8.0.dist-info'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/werkzeug/test.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case01_tool:0.0.1 - Compiling './mock_server.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:24 environment_python.go:333: [32m[INFO]pre-loaded the plugin benchmark/case01_tool:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:25 run.go:147: [32m[INFO]plugin benchmark/case01_tool:0.0.1 started[0m
+PLUGIN_STARTUP: 2026/01/29 03:53:26 stdio.go:173: [32m[INFO]plugin benchmark/case01_tool:0.0.1: Installed tool: search_provider[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"plugin_ready","response":{"info":"plugin loaded"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_OUT: {"invoke_id":"tool-001","type":"plugin_response","response":{"result":true}}
+PLUGIN_OUT: {"invoke_id":"tool-001","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_OUT: {"invoke_id":"tool-002","type":"plugin_response","response":{"message":{"json_object":{"body":"{\"api_key\":\"demo\",\"query\":\"hello\",\"limit\":3}","ok":true,"path":"/tool/search"}},"meta":null,"type":"json"}}
+PLUGIN_OUT: {"invoke_id":"tool-002","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}

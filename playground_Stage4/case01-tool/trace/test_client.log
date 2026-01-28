@@ -1,0 +1,15 @@
+Sending validate_tool_credentials...
+Response: []
+Sending invoke_tool (search)...
+Traceback (most recent call last):
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case01-tool/test_client.py", line 152, in <module>
+    main()
+    ~~~~^^
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case01-tool/test_client.py", line 138, in main
+    resp2 = client.invoke("tool", "invoke_tool", req2)
+  File "/home/admin/ACodeSpace/local/DifyPluginSkillBenchmark/playground/case01-tool/test_client.py", line 55, in invoke
+    self.proc.stdin.write(json.dumps(payload) + "\n")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name=4 encoding='UTF-8'>
+BrokenPipeError: [Errno 32] Broken pipe

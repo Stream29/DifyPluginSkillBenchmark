@@ -1,0 +1,21 @@
+identity:
+  name: fetch_data
+  author: benchmark
+  label:
+    en_US: Fetch Data
+description:
+  human:
+    en_US: Fetch data by item_id from local mock server
+  llm: Fetch data by item_id from local mock server
+parameters:
+  - name: item_id
+    type: string
+    required: true
+    label:
+      en_US: Item ID
+    human_description:
+      en_US: The ID of the item to fetch
+    llm_description: The ID of the item to fetch
+    form: llm
+output:
+  type: json

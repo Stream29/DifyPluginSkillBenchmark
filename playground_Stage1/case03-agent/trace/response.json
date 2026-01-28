@@ -1,0 +1,26 @@
+[
+  {
+    "request": {
+      "invoke_id": "agent-001",
+      "type": "agent_strategy",
+      "action": "invoke_agent_strategy",
+      "request": {
+        "strategy_name": "mock_agent_strategy",
+        "task": "hello",
+        "context": {
+          "base_url": "http://127.0.0.1:5103",
+          "api_key": "demo"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "agent-001",
+        "type": "error",
+        "response": {
+          "error": "{\"args\":{},\"error_type\":\"ValidationError\",\"message\":\"3 validation errors for AgentInvokeRequest\\nagent_strategy_provider\\n  Field required [type=missing, input_value={'action': 'invoke_agent_...432a-871b-5587cbc8f217'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\\nagent_strategy\\n  Field required [type=missing, input_value={'action': 'invoke_agent_...432a-871b-5587cbc8f217'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\\nagent_strategy_params\\n  Field required [type=missing, input_value={'action': 'invoke_agent_...432a-871b-5587cbc8f217'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\"}"
+        }
+      }
+    ]
+  }
+]

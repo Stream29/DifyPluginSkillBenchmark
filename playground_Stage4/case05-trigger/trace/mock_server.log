@@ -1,0 +1,3 @@
+Mock server running on http://127.0.0.1:5105
+MOCK_RECEIVED path=/trigger/subscribe body={"token":"demo","event":"ping","endpoint":"http://example.com/webhook"}
+127.0.0.1 - - [29/Jan/2026 05:13:03] "POST /trigger/subscribe HTTP/1.1" 200 -

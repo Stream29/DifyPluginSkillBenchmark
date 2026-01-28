@@ -1,0 +1,18 @@
+identity:
+  name: oauth_ping
+  author: benchmark
+  label:
+    en_US: OAuth Ping
+    zh_Hans: OAuth Ping
+
+description:
+  human:
+    en_US: Ping using OAuth credentials
+    zh_Hans: 使用OAuth凭据进行Ping
+  llm: Ping the server using OAuth access token
+
+parameters: []
+
+extra:
+  python:
+    source: tools/oauth_ping.py

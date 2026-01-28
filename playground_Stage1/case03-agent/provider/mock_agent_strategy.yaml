@@ -1,0 +1,17 @@
+identity:
+  author: benchmark
+  name: mock_agent_strategy
+  label:
+    en_US: "MockAgentStrategy"
+    zh_Hans: "MockAgentStrategy"
+    ja_JP: "MockAgentStrategy"
+  description:
+    en_US: "MockAgentStrategy"
+    zh_Hans: "MockAgentStrategy"
+    ja_JP: "MockAgentStrategy"
+  icon: icon.svg
+strategies:
+  - strategies/mock_agent_strategy.yaml
+extra:
+  python:
+    source: provider/mock_agent_strategy.py

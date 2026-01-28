@@ -1,0 +1,30 @@
+identity:
+  author: benchmark
+  name: case10_e2e
+  label:
+    en_US: "Case10 E2E Provider"
+  description:
+    en_US: "Full chain E2E provider with credential validation"
+  icon: icon.svg
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: API Key
+    placeholder:
+      en_US: Enter your API key
+  base_url:
+    type: text-input
+    required: true
+    label:
+      en_US: Base URL
+    placeholder:
+      en_US: http://127.0.0.1:5110
+    default: http://127.0.0.1:5110
+tools:
+  - tools/echo_request.yaml
+
+extra:
+  python:
+    source: provider/provider.py

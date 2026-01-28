@@ -1,0 +1,14 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 03:10:58 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 03:10:58 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case10-e2e:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 03:10:58 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case10-e2e:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:00 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:00 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:00 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:01 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:01 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:01 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:02 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:03 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 03:11:03 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case10-e2e:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m

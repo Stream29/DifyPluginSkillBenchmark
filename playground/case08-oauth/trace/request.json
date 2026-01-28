@@ -1,0 +1,42 @@
+[
+  {
+    "invoke_id": "oauth-001",
+    "type": "oauth",
+    "action": "get_credentials",
+    "request": {
+      "provider": "mock_oauth",
+      "redirect_uri": "http://localhost/callback",
+      "system_credentials": {
+        "client_id": "foo",
+        "client_secret": "bar",
+        "base_url": "http://127.0.0.1:5108"
+      },
+      "raw_http_request": "474554202f6f617574682f63616c6c6261636b3f636f64653d66616b652d636f646520485454502f312e310d0a0d0a",
+      "credentials": {
+        "client_id": "foo",
+        "client_secret": "bar",
+        "base_url": "http://127.0.0.1:5108"
+      },
+      "code": "fake-code"
+    }
+  },
+  {
+    "invoke_id": "oauth-002",
+    "type": "oauth",
+    "action": "refresh_credentials",
+    "request": {
+      "provider": "mock_oauth",
+      "redirect_uri": "http://localhost/callback",
+      "system_credentials": {
+        "client_id": "foo",
+        "client_secret": "bar",
+        "base_url": "http://127.0.0.1:5108"
+      },
+      "raw_http_request": "504f5354202f6f617574682f7265667265736820485454502f312e310d0a0d0a726566726573685f746f6b656e3d66616b652d726566726573682d746f6b656e",
+      "credentials": {
+        "refresh_token": "fake-refresh-token"
+      },
+      "refresh_token": "fake-refresh-token"
+    }
+  }
+]

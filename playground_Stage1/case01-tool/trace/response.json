@@ -1,0 +1,33 @@
+[
+  {
+    "request": {
+      "invoke_id": "tool-001",
+      "type": "tool",
+      "action": "validate_tool_credentials",
+      "request": {
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5101"
+        }
+      }
+    },
+    "responses": []
+  },
+  {
+    "request": {
+      "invoke_id": "tool-002",
+      "type": "tool",
+      "action": "invoke_tool",
+      "request": {
+        "tool_name": "search",
+        "query": "hello",
+        "limit": 3,
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5101"
+        }
+      }
+    },
+    "responses": []
+  }
+]

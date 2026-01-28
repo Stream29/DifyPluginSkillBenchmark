@@ -1,0 +1,34 @@
+version: 0.0.1
+type: plugin
+author: benchmark
+name: case05_trigger
+created_at: "2026-01-28T00:00:00Z"
+label:
+  en_US: Case05 Trigger
+  zh_Hans: 用例05触发器
+description:
+  en_US: Trigger plugin for benchmark case05 - subscribe and invoke events
+icon: icon.svg
+
+meta:
+  version: 0.0.1
+  arch: [amd64, arm64]
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+
+plugins:
+  triggers:
+    - provider/ping_trigger.yaml
+
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: false
+    model:
+      enabled: false
+
+tags:
+  - trigger

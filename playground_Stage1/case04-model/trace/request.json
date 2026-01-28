@@ -1,0 +1,33 @@
+[
+  {
+    "invoke_id": "model-001",
+    "type": "model",
+    "action": "validate_provider_credentials",
+    "request": {
+      "credentials": {
+        "api_key": "demo",
+        "base_url": "http://127.0.0.1:5104"
+      }
+    }
+  },
+  {
+    "invoke_id": "model-002",
+    "type": "model",
+    "action": "invoke_llm",
+    "request": {
+      "model": "mock-llm",
+      "credentials": {
+        "api_key": "demo",
+        "base_url": "http://127.0.0.1:5104"
+      },
+      "prompt_messages": [
+        {
+          "role": "user",
+          "content": "ping"
+        }
+      ],
+      "model_parameters": {},
+      "stream": false
+    }
+  }
+]

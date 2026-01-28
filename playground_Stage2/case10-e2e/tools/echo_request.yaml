@@ -1,0 +1,21 @@
+identity:
+  name: echo_request
+  author: benchmark
+  label:
+    en_US: Echo Request
+description:
+  human:
+    en_US: Echo request parameters to E2E mock server
+  llm: Echo request parameters to E2E mock server
+parameters:
+  - name: params
+    type: object
+    required: true
+    label:
+      en_US: Parameters
+    human_description:
+      en_US: JSON parameters to echo
+    llm_description: JSON parameters to echo
+    form: llm
+output:
+  type: json

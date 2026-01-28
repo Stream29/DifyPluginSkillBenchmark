@@ -1,0 +1,13 @@
+[project]
+name = "case05-trigger"
+version = "0.0.1"
+description = "Trigger plugin for benchmark case05"
+requires-python = ">=3.12"
+dependencies = [
+    "dify-plugin>=0.0.1",
+    "httpx>=0.28.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

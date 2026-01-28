@@ -1,0 +1,20 @@
+[
+  {
+    "invoke_id": "ds-001",
+    "type": "datasource",
+    "action": "validate_datasource_credentials",
+    "request": {
+      "datasource_type": "website_crawl",
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5102"}
+    }
+  },
+  {
+    "invoke_id": "ds-002",
+    "type": "datasource",
+    "action": "invoke_website_datasource_get_crawl",
+    "request": {
+      "url": "https://example.com",
+      "credentials": {"api_key": "demo", "base_url": "http://127.0.0.1:5102"}
+    }
+  }
+]

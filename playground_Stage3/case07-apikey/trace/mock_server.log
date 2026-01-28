@@ -1,0 +1,3 @@
+Mock server running on http://127.0.0.1:5107
+MOCK_RECEIVED path=/auth/validate body={"api_key":"demo"}
+MOCK_RECEIVED path=/auth/ping body={"api_key":"demo"}

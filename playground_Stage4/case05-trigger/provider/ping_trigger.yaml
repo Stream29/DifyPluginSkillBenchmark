@@ -1,0 +1,58 @@
+subscription_schema:
+  - name: event
+    type: text-input
+    required: true
+    label:
+      en_US: Event Name
+      zh_Hans: 事件名称
+    help:
+      en_US: Name of the event to subscribe to (e.g., ping)
+
+subscription_constructor:
+  parameters:
+    - name: event
+      type: string
+      required: true
+      default: ping
+      label:
+        en_US: Event Type
+        zh_Hans: 事件类型
+      description:
+        en_US: Event type to subscribe
+
+  credentials_schema:
+    token:
+      type: secret-input
+      required: true
+      label:
+        en_US: Token
+        zh_Hans: 令牌
+      help:
+        en_US: Authentication token
+
+    base_url:
+      type: text-input
+      required: true
+      default: "http://127.0.0.1:5105"
+      label:
+        en_US: Base URL
+        zh_Hans: 基础URL
+      help:
+        en_US: Mock server base URL
+
+events:
+  - events/ping_event.yaml
+
+identity:
+  author: benchmark
+  name: ping_trigger
+  label:
+    en_US: Ping Trigger
+    zh_Hans: Ping触发器
+  description:
+    en_US: Trigger that subscribes to ping events and forwards to mock server
+  icon: icon.svg
+
+extra:
+  python:
+    source: provider/ping_trigger.py

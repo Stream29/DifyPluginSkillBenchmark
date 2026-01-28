@@ -1,0 +1,61 @@
+[
+  {
+    "request": {
+      "invoke_id": "e2e-001",
+      "type": "tool",
+      "action": "validate_tool_credentials",
+      "request": {
+        "provider": "case10_e2e",
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5110"
+        }
+      }
+    },
+    "responses": []
+  },
+  {
+    "request": {
+      "invoke_id": "e2e-002",
+      "type": "tool",
+      "action": "invoke_tool",
+      "request": {
+        "provider": "case10_e2e",
+        "tool": "echo_request",
+        "tool_parameters": {
+          "params": {
+            "text": "hello"
+          }
+        },
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5110"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "e2e-002",
+        "type": "plugin_response",
+        "response": {
+          "message": {
+            "json_object": {
+              "body": "{\"api_key\":\"demo\",\"params\":{\"text\":\"hello\"}}",
+              "ok": true,
+              "path": "/e2e/echo"
+            }
+          },
+          "meta": null,
+          "type": "json"
+        }
+      },
+      {
+        "invoke_id": "e2e-002",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  }
+]

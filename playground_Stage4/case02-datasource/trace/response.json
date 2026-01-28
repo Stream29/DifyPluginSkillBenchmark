@@ -1,0 +1,80 @@
+[
+  {
+    "request": {
+      "invoke_id": "ds-001",
+      "type": "datasource",
+      "action": "validate_datasource_credentials",
+      "request": {
+        "provider": "crawl_provider",
+        "user_id": "user-001",
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5102"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "ds-001",
+        "type": "plugin_response",
+        "response": {
+          "result": true
+        }
+      },
+      {
+        "invoke_id": "ds-001",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "invoke_id": "ds-002",
+      "type": "datasource",
+      "action": "invoke_website_datasource_get_crawl",
+      "request": {
+        "provider": "crawl_provider",
+        "user_id": "user-001",
+        "datasource": "website_crawl",
+        "credentials": {
+          "api_key": "demo",
+          "base_url": "http://127.0.0.1:5102"
+        },
+        "datasource_parameters": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    "responses": [
+      {
+        "invoke_id": "ds-002",
+        "type": "plugin_response",
+        "response": {
+          "result": {
+            "completed": 1,
+            "status": "success",
+            "total": 1,
+            "web_info_list": [
+              {
+                "content": "{'ok': True, 'path': '/datasource/crawl', 'body': '{\"url\":\"https://example.com\",\"api_key\":\"demo\"}'}",
+                "description": "Mock Description",
+                "source_url": "https://example.com",
+                "title": "Mock Title"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "invoke_id": "ds-002",
+        "type": "plugin_invoke_end",
+        "response": {
+          "info": "plugin invoke end"
+        }
+      }
+    ]
+  }
+]

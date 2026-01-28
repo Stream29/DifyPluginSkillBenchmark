@@ -1,0 +1,27 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 05:11:51 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 05:11:51 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:51 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:52 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:52 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:52 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:53 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:53 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:53 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:53 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:54 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:54 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:55 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/pydantic/v1/datetime_parse.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:55 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing './.venv/lib/python3.12/site-packages/tiktoken-0.8.0.dist-info'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:55 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/werkzeug/test.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:55 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './datasources/website_crawl.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:55 environment_python.go:333: [32m[INFO]pre-loaded the plugin benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 05:11:57 run.go:147: [32m[INFO]plugin benchmark/case02_datasource:0.0.1 started[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"plugin_ready","response":{"info":"plugin loaded"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_OUT: {"invoke_id":"ds-001","type":"plugin_response","response":{"result":true}}
+PLUGIN_OUT: {"invoke_id":"ds-001","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_OUT: {"invoke_id":"ds-002","type":"plugin_response","response":{"result":{"completed":1,"status":"success","total":1,"web_info_list":[{"content":"{'ok': True, 'path': '/datasource/crawl', 'body': '{\"url\":\"https://example.com\",\"api_key\":\"demo\"}'}","description":"Mock Description","source_url":"https://example.com","title":"Mock Title"}]}}}
+PLUGIN_OUT: {"invoke_id":"ds-002","type":"plugin_invoke_end","response":{"info":"plugin invoke end"}}

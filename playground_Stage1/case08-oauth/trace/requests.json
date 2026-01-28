@@ -1,0 +1,24 @@
+[
+  {
+    "invoke_id": "oauth-001",
+    "type": "oauth",
+    "action": "get_credentials",
+    "request": {
+      "provider": "mock_oauth",
+      "redirect_uri": "http://localhost/callback",
+      "credentials": {"client_id": "foo", "client_secret": "bar", "base_url": "http://127.0.0.1:5108"},
+      "code": "fake-code"
+    }
+  },
+  {
+    "invoke_id": "oauth-002",
+    "type": "oauth",
+    "action": "refresh_credentials",
+    "request": {
+      "provider": "mock_oauth",
+      "redirect_uri": "http://localhost/callback",
+      "credentials": {"client_id": "foo", "client_secret": "bar", "base_url": "http://127.0.0.1:5108"},
+      "refresh_token": "fake-refresh-token"
+    }
+  }
+]

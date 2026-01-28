@@ -1,0 +1,45 @@
+=== E2E RUN ===
+PLUGIN_STARTUP: 2026/01/29 01:55:22 pool.go:32: [32m[INFO]init routine pool, size: 10000[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"info","response":{"info":"loading plugin"}}
+PLUGIN_STARTUP: 2026/01/29 01:55:22 full_duplex.go:27: [32m[INFO]new plugin logged in: benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:22 full_duplex.go:59: [32m[INFO]init environment for plugin benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing '.'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing './.venv/lib/python3.12/site-packages/dify_plugin/commands'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:23 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dify_plugin/interfaces/__init__.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/dpkt/gzip.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/fileobject.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__backdoor.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/gevent/tests/test__socket_send_memoryview.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:24 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/packaging/pylock.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/pydantic/v1/datetime_parse.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Listing './.venv/lib/python3.12/site-packages/tiktoken-0.8.0.dist-info'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './.venv/lib/python3.12/site-packages/werkzeug/test.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:25 environment_python.go:300: [32m[INFO]pre-compiling benchmark/case02_datasource:0.0.1 - Compiling './datasources/website_crawl.py'......[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:25 environment_python.go:333: [32m[INFO]pre-loaded the plugin benchmark/case02_datasource:0.0.1[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:26 run.go:147: [32m[INFO]plugin benchmark/case02_datasource:0.0.1 started[0m
+PLUGIN_STARTUP: 2026/01/29 01:55:27 run.go:135: [31m[ERROR]plugin benchmark/case02_datasource:0.0.1 exited with error: exit status 1
+PLUGIN_STARTUP: 04b49a256846f791c0c8/.venv/lib/python3.12/site-packages/dify_plugin/core/plugin_registration.py", line 113, in __init__
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: self._load_plugin_configuration()
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: File "/tmp/plugin-run-2689400103/benchmark/case02_datasource-0.0.1@831f77d37ab5888fef28e9550c676b0ae68ba628622b04b49a256846f791c0c8/.venv/lib/python3.12/site-packages/dify_plugin/core/plugin_registration.py", line 164, in _load_plugin_configuration
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: raise ValueError(f"Error loading plugin configuration: {e!s}") from e
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: ValueError: Error loading plugin configuration: 2 validation errors for DatasourceProviderManifest
+PLUGIN_STARTUP: credentials_schema.0.name
+PLUGIN_STARTUP: Field required [type=missing, input_value={'variable': 'api_key', '...输入您的API密钥'}}, input_type=dict]
+PLUGIN_STARTUP: For further information visit https://errors.pydantic.dev/2.12/v/missing
+PLUGIN_STARTUP: credentials_schema.1.name
+PLUGIN_STARTUP: Field required [type=missing, input_value={'variable': 'base_url', ...ns': '输入基础URL'}}, input_type=dict]
+PLUGIN_STARTUP: For further information visit https://errors.pydantic.dev/2.12/v/missing
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: 
+PLUGIN_STARTUP: [0m
+PLUGIN_STARTUP: 2026/01/29 01:55:27 run.go:185: [32m[INFO]plugin benchmark/case02_datasource:0.0.1 stopped[0m
+PLUGIN_STARTUP: {"invoke_id":"","type":"plugin_ready","response":{"info":"plugin loaded"}}
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_ERROR: timeout waiting for response
+PLUGIN_OUT: {"invoke_id":"","type":"info","response":{"info":"received request"}}
+PLUGIN_ERROR: timeout waiting for response
